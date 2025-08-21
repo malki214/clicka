@@ -44,7 +44,7 @@ import {ShowDocumentTemplate} from './MainMenu/DocumentManagement/Components/Sho
 import AddDocumentTemplate from './MainMenu/DocumentManagement/Components/AddDocumentTemplate';
 import { ExpenseList } from './MainMenu/Billing/Components/expenseManagementSystem/expenseList';
 import { DocumentTemplatePreviewPage } from './MainMenu/DocumentManagement/Components/DocumentTempExport';
-import { BillingRouting } from './MainMenu/Billing/Components/BillingRouting';
+import { BillingRouting } from './MainMenu/Billing/Components/billingRouting';
 
 export const Routing = () => {
   const [vendors, setVendors] = useState<Vendor[]>([]);
