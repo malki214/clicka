@@ -40,8 +40,9 @@
     "node-fetch": "^3.3.2",
     "package": "^1.0.1",
     "papaparse": "^5.5.3",
-    "project": "^0.1.6",
+    "puppeteer": "^24.15.0",
     "shared-types": "*",
+    "supertest": "^7.1.4",
     "swagger-ui-express": "^5.0.1",
     "ts-node": "^10.9.2",
     "uuid": "^11.1.0"
@@ -62,9 +63,11 @@
     "@types/node-cron": "^3.0.11",
     "@types/papaparse": "^5.3.16",
     "@types/parse-json": "^7.0.0",
+    "@types/supertest": "^6.0.3",
     "@types/swagger-jsdoc": "^6.0.4",
     "@types/swagger-ui-express": "^4.1.8",
-    "nodemon": "^3.1.10"
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
   },
   "resolutions": {
     "@types/express": "^4.17.21",
